@@ -20,7 +20,7 @@ NAV = [
 ]
 
 ARROW = '<span class="arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 10h13M11 4l6 6-6 6" stroke="currentColor" stroke-width="2.2" fill="none"/></svg></span>'
-PH_TEL = '<span class="ph-tel">[Platzhalter Telefonnummer]</span>'
+PH_TEL = '<span class="tel">+49 4103 187 17 60</span>'
 
 HEAD = """<!doctype html>
 <html lang="de">
@@ -63,16 +63,15 @@ FOOTER = """</main>
         <h2 id="h-kontakt"><span class="light">Haben Sie</span> Fragen?</h2>
         <p>Rufen Sie uns gern an. Wir nehmen uns Zeit für Ihr Anliegen.</p>
         <p><strong>ASSISTENTIUM gGmbH</strong><br>Rosengarten 8<br>22880 Wedel</p>
-        <p>Telefon <span class="tel">+49 4103 187 17 60</span><br>Mo bis Fr, 8 bis 12 Uhr<br>Fax +49 4103 187 17 58</p>
+        <p>Telefon <span class="tel">+49 4103 187 17 60</span><br>Mo bis Fr, 8 bis 13 Uhr<br>Fax +49 4103 187 17 58</p>
       </div>
       <div class="stack">
         <ul class="people">
-          <li><span class="area">Geschäftsführung · Schulbegleitung · Bewerbungen</span><strong>Berit Johannsen</strong>{ph}</li>
-          <li><span class="area">Geschäftsführung · Schulbegleitung · Bewerbungen</span><strong>Sabrina Gollian</strong>{ph}</li>
-          <li><span class="area">Alltagsbegleitung &amp; FED</span><strong>Frau Varga-Schicht</strong>{ph}</li>
-          <li><span class="area">Büro</span><strong>Anja Heeßel</strong>{ph}</li>
+          <li><span class="area">Allgemeine Fragen &amp; Beratung</span><strong>info@assistentium.de</strong></li>
+          <li><span class="area">Bewerbungen</span><strong>bewerbung@assistentium.de</strong></li>
+          <li><span class="area">E-Rechnungen</span><strong>rechnungen@assistentium.de</strong></li>
         </ul>
-        <p class="proto-note"><strong>Zur Abstimmung:</strong> Ansprechpartnerinnen pro Bereich und Telefonnummern klärt Mel. Für KOMPASS fehlt noch ein Name.</p>
+        <p class="proto-note"><strong>Zur Abstimmung:</strong> Telefonzeit 8 bis 13 Uhr bestätigen (alte Seite: 8 bis 12 Uhr). info@ und bewerbung@ sind Vorschläge und müssen ggf. noch eingerichtet werden.</p>
       </div>
     </div>
     <div class="partners" aria-label="Partner und Auszeichnungen">
@@ -86,7 +85,6 @@ FOOTER = """</main>
     <div class="wrap">
       <span>© 2026 ASSISTENTIUM gGmbH</span>
       <a href="#kontakt">Impressum</a><a href="#kontakt">Datenschutz</a><a href="#kontakt">Barrierefreiheit</a>
-      <span>E-Rechnungen: rechnungen@assistentium.de</span>
       <a href="https://www.instagram.com/assistentium/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.facebook.com/Assistentium/" target="_blank" rel="noopener">Facebook</a>
     </div>

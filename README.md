@@ -12,7 +12,7 @@ Klickbarer Prototyp für den Relaunch von assistentium.de (Joomla → WordPress/
 | `leistungen.html` | Schulbegleitung, Familienhilfe, Alltagsbegleitung & FED mit Sprungmarken |
 | `kompass.html` | KOMPASS by ASSISTENTIUM: Prinzip, für Bewohner, für Wohnungsunternehmen |
 | `kreativangebote.html` | Kreativ-Angebote: Kreativ-Raum, Schreibwerkstatt, Kinder-Kochstube, gemeinsame Infos |
-| `karriere.html` | Team, Schulungsprogramm, Benefits, offene Stellen, Bewerbung |
+| `karriere.html` | Team, Benefits, offene Stellen, Bewerbung |
 | `aktuelles.html` | Beitragsübersicht (Blog-Design) |
 | `beitrag-tannenbaumaktion.html` | Vorlage für einen einzelnen Beitrag |
 
@@ -34,6 +34,6 @@ python3 tools/build.py
 
 - Texte sind sinngemäß nach der alten Website. Im WordPress-Aufbau werden sie aus Joomla übernommen.
 - Gestrichelte Kästen sind offene Punkte zur Abstimmung.
-- Telefonnummern der Ansprechpartnerinnen sind bewusst Platzhalter.
+- Keine Namen von Mitarbeitenden auf der Website: Kontakt über die zentrale Nummer und rollenbasierte E-Mail-Adressen.
 - Der Imagefilm ist per Zwei-Klick-Lösung über youtube-nocookie.com eingebunden: Vor dem Klick werden keine Daten an YouTube übertragen.
 - `noindex` und `robots.txt`: Der Prototyp soll nicht in Suchmaschinen auftauchen.

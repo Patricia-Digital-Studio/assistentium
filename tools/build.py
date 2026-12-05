@@ -9,12 +9,12 @@ import pathlib, re, html
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = ROOT / "tools" / "pages"
-STAND = "21.11.2026"
+STAND = "05.12.2026"
 
 NAV = [
     ("leistungen", "leistungen.html", "Leistungen"),
     ("kompass", "kompass.html", "KOMPASS"),
-    ("kreativangebote", "kreativangebote.html", "Kreativangebote"),
+    ("kreativangebote", "kreativangebote.html", "Kreativ-Angebote"),
     ("karriere", "karriere.html", "Karriere"),
     ("aktuelles", "aktuelles.html", "Aktuelles"),
 ]
@@ -33,7 +33,7 @@ HEAD = """<!doctype html>
 <link rel="icon" href="assets/img/assistentium-logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Hind:wght@400;600;700&family=Montserrat:wght@300;500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Hind:wght@400;600;700&family=Montserrat:wght@300;500;600;700&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/main.js"></script>
 </head>

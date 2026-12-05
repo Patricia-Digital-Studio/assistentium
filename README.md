@@ -2,7 +2,7 @@
 
 Klickbarer Prototyp für den Relaunch von assistentium.de (Joomla → WordPress/Divi, Launch Januar 2027).
 
-**Stand:** 21.11.2026 · Ansehen: https://patricia-digital-studio.github.io/assistentium/
+**Stand:** 05.12.2026 · Ansehen: https://patricia-digital-studio.github.io/assistentium/
 
 ## Seiten
 
@@ -11,7 +11,7 @@ Klickbarer Prototyp für den Relaunch von assistentium.de (Joomla → WordPress/
 | `index.html` | Startseite: Hero mit Standbild aus dem Imagefilm, Leistungen, Imagefilm, Leitbild, KOMPASS, Karriere, Aktuelles, Spenden |
 | `leistungen.html` | Schulbegleitung, Familienhilfe, Alltagsbegleitung & FED mit Sprungmarken |
 | `kompass.html` | KOMPASS by ASSISTENTIUM: Prinzip, für Bewohner, für Wohnungsunternehmen |
-| `kreativangebote.html` | Kreativ-Raum, Schreibwerkstatt, Kinder-Kochstube, gemeinsame Infos |
+| `kreativangebote.html` | Kreativ-Angebote: Kreativ-Raum, Schreibwerkstatt, Kinder-Kochstube, gemeinsame Infos |
 | `karriere.html` | Team, Schulungsprogramm, Benefits, offene Stellen, Bewerbung |
 | `aktuelles.html` | Beitragsübersicht (Blog-Design) |
 | `beitrag-tannenbaumaktion.html` | Vorlage für einen einzelnen Beitrag |

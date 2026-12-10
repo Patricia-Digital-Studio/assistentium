@@ -9,14 +9,18 @@ import pathlib, re, html
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = ROOT / "tools" / "pages"
-STAND = "05.12.2026"
+STAND = "10.12.2026"
 
 NAV = [
-    ("leistungen", "leistungen.html", "Leistungen"),
-    ("kompass", "kompass.html", "KOMPASS"),
-    ("kreativangebote", "kreativangebote.html", "Kreativ-Angebote"),
-    ("karriere", "karriere.html", "Karriere"),
-    ("aktuelles", "aktuelles.html", "Aktuelles"),
+    ("leistungen", "leistungen.html", "Leistungen", [
+        ("leistungen.html#schulbegleitung", "Schulbegleitung", ""),
+        ("leistungen.html#familienhilfe", "Familienhilfe", ""),
+        ("leistungen.html#alltagsbegleitung", "Alltagsbegleitung &amp; FED", ""),
+        ("kompass.html", "KOMPASS", "child"),
+    ]),
+    ("kreativangebote", "kreativangebote.html", "Kreativ-Angebote", None),
+    ("karriere", "karriere.html", "Karriere", None),
+    ("aktuelles", "aktuelles.html", "Aktuelles", None),
 ]
 
 ARROW = '<span class="arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 10h13M11 4l6 6-6 6" stroke="currentColor" stroke-width="2.2" fill="none"/></svg></span>'
@@ -33,7 +37,7 @@ HEAD = """<!doctype html>
 <link rel="icon" href="assets/img/assistentium-logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Hind:wght@400;600;700&family=Montserrat:wght@300;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;500;600;700&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/main.js"></script>
 </head>
@@ -67,11 +71,10 @@ FOOTER = """</main>
       </div>
       <div class="stack">
         <ul class="people">
-          <li><span class="area">Allgemeine Fragen &amp; Beratung</span><strong>info@assistentium.de</strong></li>
-          <li><span class="area">Bewerbungen</span><strong>bewerbung@assistentium.de</strong></li>
-          <li><span class="area">E-Rechnungen</span><strong>rechnungen@assistentium.de</strong></li>
+          <li><span class="area">E-Mail</span><strong class="mail-big">info@assistentium.de</strong></li>
         </ul>
-        <p class="proto-note"><strong>Zur Abstimmung:</strong> Telefonzeit 8 bis 13 Uhr bestätigen (alte Seite: 8 bis 12 Uhr). info@ und bewerbung@ sind Vorschläge und müssen ggf. noch eingerichtet werden.</p>
+        <p>Für Fragen, Anmeldungen, Bewerbungen und Rechnungen. Die meisten Anliegen klären wir per E-Mail.</p>
+        <p class="proto-note"><strong>Zur Abstimmung:</strong> Telefonzeit 8 bis 13 Uhr bestätigen (alte Seite: 8 bis 12 Uhr).</p>
       </div>
     </div>
     <div class="partners" aria-label="Partner und Auszeichnungen">
@@ -97,9 +100,21 @@ FOOTER = """</main>
 
 def nav_html(active):
     out = []
-    for key, href, label in NAV:
+    for key, href, label, sub in NAV:
         cur = ' aria-current="page"' if key == active else ""
-        out.append(f'        <li><a href="{href}"{cur}>{label}</a></li>')
+        if not sub:
+            out.append(f'        <li><a href="{href}"{cur}>{label}</a></li>')
+            continue
+        items = "\n".join(
+            f'            <li class="{cls}"><a href="{h}">{l}</a></li>' if cls else f'            <li><a href="{h}">{l}</a></li>'
+            for h, l, cls in sub)
+        out.append(f'''        <li class="has-sub">
+          <a href="{href}"{cur}>{label}</a>
+          <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-{key}"><span class="sr">Untermenü {label}</span><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none"/></svg></button>
+          <ul class="sub" id="sub-{key}">
+{items}
+          </ul>
+        </li>''')
     return "\n".join(out)
 
 

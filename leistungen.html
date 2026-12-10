@@ -9,21 +9,29 @@
 <link rel="icon" href="assets/img/assistentium-logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Hind:wght@400;600;700&family=Montserrat:wght@300;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;500;600;700&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/main.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
-<div class="proto-bar" role="note"><div class="wrap"><span><strong>Prototyp</strong> · Stand 05.12.2026</span><span>Texte sinngemäß nach der alten Website, im WordPress-Aufbau übernehmen wir sie aus Joomla</span><span>Gestrichelte Kästen: zur Abstimmung</span></div></div>
+<div class="proto-bar" role="note"><div class="wrap"><span><strong>Prototyp</strong> · Stand 10.12.2026</span><span>Texte sinngemäß nach der alten Website, im WordPress-Aufbau übernehmen wir sie aus Joomla</span><span>Gestrichelte Kästen: zur Abstimmung</span></div></div>
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="index.html"><img src="assets/img/assistentium-logo.svg" alt="ASSISTENTIUM, zur Startseite" width="1702" height="365"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
     <nav id="nav" aria-label="Hauptnavigation">
       <ul>
-        <li><a href="leistungen.html" aria-current="page">Leistungen</a></li>
-        <li><a href="kompass.html">KOMPASS</a></li>
+        <li class="has-sub">
+          <a href="leistungen.html" aria-current="page">Leistungen</a>
+          <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-leistungen"><span class="sr">Untermenü Leistungen</span><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none"/></svg></button>
+          <ul class="sub" id="sub-leistungen">
+            <li><a href="leistungen.html#schulbegleitung">Schulbegleitung</a></li>
+            <li><a href="leistungen.html#familienhilfe">Familienhilfe</a></li>
+            <li><a href="leistungen.html#alltagsbegleitung">Alltagsbegleitung &amp; FED</a></li>
+            <li class="child"><a href="kompass.html">KOMPASS</a></li>
+          </ul>
+        </li>
         <li><a href="kreativangebote.html">Kreativ-Angebote</a></li>
         <li><a href="karriere.html">Karriere</a></li>
         <li><a href="aktuelles.html">Aktuelles</a></li>
@@ -49,6 +57,7 @@
     <li><a href="#schulbegleitung">Schulbegleitung</a></li>
     <li><a href="#familienhilfe">Familienhilfe</a></li>
     <li><a href="#alltagsbegleitung">Alltagsbegleitung &amp; FED</a></li>
+    <li><a href="kompass.html">KOMPASS</a></li>
   </ul></div>
 </nav>
 
@@ -187,11 +196,10 @@
       </div>
       <div class="stack">
         <ul class="people">
-          <li><span class="area">Allgemeine Fragen &amp; Beratung</span><strong>info@assistentium.de</strong></li>
-          <li><span class="area">Bewerbungen</span><strong>bewerbung@assistentium.de</strong></li>
-          <li><span class="area">E-Rechnungen</span><strong>rechnungen@assistentium.de</strong></li>
+          <li><span class="area">E-Mail</span><strong class="mail-big">info@assistentium.de</strong></li>
         </ul>
-        <p class="proto-note"><strong>Zur Abstimmung:</strong> Telefonzeit 8 bis 13 Uhr bestätigen (alte Seite: 8 bis 12 Uhr). info@ und bewerbung@ sind Vorschläge und müssen ggf. noch eingerichtet werden.</p>
+        <p>Für Fragen, Anmeldungen, Bewerbungen und Rechnungen. Die meisten Anliegen klären wir per E-Mail.</p>
+        <p class="proto-note"><strong>Zur Abstimmung:</strong> Telefonzeit 8 bis 13 Uhr bestätigen (alte Seite: 8 bis 12 Uhr).</p>
       </div>
     </div>
     <div class="partners" aria-label="Partner und Auszeichnungen">

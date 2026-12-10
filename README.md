@@ -18,9 +18,9 @@ Klickbarer Prototyp für den Relaunch von assistentium.de (Joomla → WordPress/
 
 Kontakt steht auf jeder Seite im Footer.
 
-## Varianten
+## Gestaltung
 
-Unten rechts schaltet der Button **Varianten** zwischen Farbvarianten (Waldgrün, Anthrazit, Hell) und Fließtext-Schriften (Atkinson Hyperlegible, Hind) um. Direktlinks gehen auch: `index.html?farbe=hell&schrift=hind`.
+Entschieden am 10.12.2026: helle Gestaltung (Bänder `#F1F4D6`, Akzent `#3D5418`, Buttons `#1F3B2D`) und Atkinson Hyperlegible Next als Fließtext. Der Varianten-Umschalter ist entfernt.
 
 ## Bearbeiten
 

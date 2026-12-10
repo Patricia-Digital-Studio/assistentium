@@ -1,20 +1,4 @@
 (function () {
-  var root = document.documentElement;
-
-  /* ---------- Varianten (nur Prototyp) ---------- */
-  var KEY = 'assistentium-proto';
-  var defaults = { farbe: 'waldgruen', schrift: 'atkinson' };
-  var state = Object.assign({}, defaults);
-  try { Object.assign(state, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
-  var params = new URLSearchParams(location.search);
-  ['farbe', 'schrift'].forEach(function (k) { if (params.get(k)) state[k] = params.get(k); });
-  function apply() {
-    root.setAttribute('data-farbe', state.farbe);
-    root.setAttribute('data-schrift', state.schrift);
-    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
-  }
-  apply();
-
   document.addEventListener('DOMContentLoaded', function () {
     /* Menü */
     var nav = document.getElementById('nav');
@@ -29,6 +13,16 @@
     desktop.addEventListener('change', function () { setMenu(false); });
     nav.addEventListener('click', function (e) { if (e.target.closest('a') && !desktop.matches) setMenu(false); });
     setMenu(false);
+
+    /* Untermenü (Desktop: Klick auf Pfeil, Hover; Escape schließt) */
+    document.querySelectorAll('.has-sub').forEach(function (li) {
+      var tg = li.querySelector('.sub-toggle');
+      function setSub(open) { li.classList.toggle('open', open); tg.setAttribute('aria-expanded', String(open)); }
+      tg.addEventListener('click', function () { setSub(!li.classList.contains('open')); });
+      li.addEventListener('keydown', function (e) { if (e.key === 'Escape' && li.classList.contains('open')) { setSub(false); tg.focus(); } });
+      li.addEventListener('focusout', function (e) { if (!li.contains(e.relatedTarget)) setSub(false); });
+      document.addEventListener('click', function (e) { if (!li.contains(e.target)) setSub(false); });
+    });
 
     /* Imagefilm: Zwei-Klick-Lösung, YouTube lädt erst nach Klick */
     var video = document.getElementById('video');
@@ -78,34 +72,6 @@
         var done = function () { var t = b.textContent; b.textContent = 'Kopiert'; setTimeout(function () { b.textContent = t; }, 1600); };
         if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () {});
       });
-    });
-
-    /* Varianten-Panel */
-    var wrap = document.createElement('div');
-    wrap.className = 'variants';
-    wrap.innerHTML =
-      '<div class="variants-panel" id="variants-panel" hidden>' +
-        '<fieldset><legend>Farbe der dunklen Flächen</legend>' +
-          '<label><input type="radio" name="farbe" value="waldgruen"><span class="sw" style="background:#1F3B2D"></span>Waldgrün</label>' +
-          '<label><input type="radio" name="farbe" value="anthrazit"><span class="sw" style="background:#2E3236"></span>Anthrazit</label>' +
-          '<label><input type="radio" name="farbe" value="hell"><span class="sw" style="background:#F1F4D6"></span>Hell, ohne dunkle Flächen</label>' +
-        '</fieldset>' +
-        '<fieldset><legend>Fließtext-Schrift</legend>' +
-          '<label><input type="radio" name="schrift" value="atkinson">Atkinson Hyperlegible (Lesbarkeit)</label>' +
-          '<label><input type="radio" name="schrift" value="hind">Hind (nah an Frutiger aus dem Logo)</label>' +
-        '</fieldset>' +
-        '<p>Nur im Prototyp. Die Auswahl bleibt beim Seitenwechsel erhalten. Alle Varianten erfüllen den Kontrast für Barrierefreiheit.</p>' +
-      '</div>' +
-      '<button class="variants-toggle" type="button" aria-expanded="false" aria-controls="variants-panel">Varianten</button>';
-    document.body.appendChild(wrap);
-    var panel = wrap.querySelector('.variants-panel');
-    var toggle = wrap.querySelector('.variants-toggle');
-    toggle.addEventListener('click', function () {
-      var open = panel.hidden; panel.hidden = !open; toggle.setAttribute('aria-expanded', String(open));
-    });
-    wrap.querySelectorAll('input').forEach(function (inp) {
-      inp.checked = state[inp.name] === inp.value;
-      inp.addEventListener('change', function () { state[inp.name] = inp.value; apply(); });
     });
   });
 })();

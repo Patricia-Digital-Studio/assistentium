@@ -2,7 +2,9 @@
 
 Klickbarer Prototyp für den Relaunch von assistentium.de (Joomla → WordPress/Divi, Launch Januar 2027).
 
-**Stand:** 05.12.2026 · Ansehen: https://patricia-digital-studio.github.io/assistentium/
+**Stand:** 10.12.2026 · Ansehen: https://patricia-digital-studio.github.io/assistentium/
+
+**Übergabe für den WordPress-Aufbau:** [UEBERGABE.md](UEBERGABE.md)
 
 ## Seiten
 

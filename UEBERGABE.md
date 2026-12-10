@@ -45,6 +45,7 @@
 - **Nur eine E-Mail-Adresse: info@assistentium.de** (auch für Bewerbungen und Rechnungen; bewerbung@ und rechnungen@ gibt es nicht).
 - Eine Telefonnummer: **+49 4103 187 17 60**, Fax +49 4103 187 17 58. Telefonzeit Mo–Fr **8–13 Uhr** (noch zu bestätigen, alte Seite: 8–12 Uhr).
 - **Schulungsprogramm** kommt nicht auf die Seite.
+- **Berufscoaching** entfällt (entschieden 10.12.), alte URL leitet auf `/leistungen/` weiter.
 - **Förderpenny**: nicht mehr als Spendenweg, aber als Beitrag in Aktuelles („2026 waren wir beim Förderpenny dabei“).
 - **KOMPASS** bleibt eigene Seite, hängt im Menü unter Leistungen → eingerückt unter Alltagsbegleitung (Berit: gehört zur Alltagsbegleitung).
 - Kinder-Kochstube bleibt vorerst drin (Termine sind von 2024 – Hinweis auf der Seite).
@@ -150,7 +151,7 @@ Abgleich mit der Startseite der alten Website am 10.12.: alle dort verlinkten Be
 | `/alltagsbegleitung` | `/leistungen/#alltagsbegleitung` |
 | `/kompass`, `/kompass/kompassfuerbewohner`, `/kompass/fuer-anbieter` | `/kompass/` (ggf. mit Anker) |
 | `/angebote/kreativ-raum`, `/angebote/schreibwerkstatt` | `/kreativ-angebote/` |
-| `/angebote/berufscoaching` | **offen** (siehe 6) |
+| `/angebote/berufscoaching` | `/leistungen/` (Angebot entfällt) |
 | `/teams-jobs` | `/karriere/` |
 | `/stellenangebote/stellenangebot-schulbegleiter` | `/karriere/#stelle-schulbegleitung` |
 | `/stellenangebote/stellenangebot-erzieher` | `/karriere/#stelle-erzieher` |
@@ -185,7 +186,6 @@ Joomla-URLs mit `?view=article&id=` brauchen Redirects mit Query-Parameter (Redi
 
 - [ ] Telefonzeit 8–13 Uhr von Berit bestätigen lassen.
 - [ ] Tannenbaumaktion: Foto von Mel → Beitrag nach Vorlage `beitrag-tannenbaumaktion.html`.
-- [ ] **Berufscoaching** (alte Seite: Angebote → Berufscoaching) ist im Prototyp nicht enthalten. Klären: weglassen (dann Redirect auf `/leistungen/`) oder eigene Seite.
 - [ ] Haftungsausschluss-Text ins Impressum übernehmen; Impressum und Datenschutz aus Joomla übernehmen und Datenschutz an neue Dienste anpassen (YouTube-nocookie, lokale Fonts, ggf. Formular).
 - [ ] Erklärung zur Barrierefreiheit (Footer-Link) – Text erstellen.
 - [ ] Weitere Joomla-Artikel ohne Startseiten-Link prüfen (siehe 4).
